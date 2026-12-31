@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#3a2140;background:#e9fbd9}
+a{color:#3a2140}a:focus-visible{outline:3px solid #0a6ea8;outline-offset:3px}
+.top{background:linear-gradient(#3fb8f0,#8fe0f5);border-bottom:14px solid #7ed348}.in{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+.nav{padding:.9rem 0;font-weight:700}.nav a{text-decoration:none;margin-right:1.2rem;display:inline-block;padding:.3rem 0}
+h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.12;margin:0 0 .5rem;text-wrap:balance}h2{margin:2.4rem 0 .6rem;line-height:1.25}h3{margin:1.4rem 0 .2rem;font-size:1.08rem}
+p,li{max-width:42rem}main{padding:.5rem 0 3rem}ul,ol{padding-left:1.25rem}li{margin:.25rem 0}
+.hero{padding:1.2rem 0 2.2rem}.hero p{margin:0;max-width:38rem}
+.game{display:flex;gap:1.3rem;align-items:center}.game img{width:112px;height:112px;border-radius:24px;flex:none}
+.b{display:inline-block;margin-top:1rem;padding:.7rem 1.4rem;border-radius:1rem;background:#3a2140;color:#fff;font-weight:700;text-decoration:none}.b:hover{background:#573360}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.6rem 1.4rem;padding:0;list-style:none}.cards li{margin:0}
+.cards a{display:block;text-decoration:none}.cards img{width:100%;height:auto;border-radius:1rem;display:block}.cards strong{display:block;margin-top:.6rem;font-size:1.1rem;text-decoration:underline;text-underline-offset:.2em}
+.shots{display:flex;gap:.9rem;overflow-x:auto;padding:.2rem 0 1rem}.shots img{width:200px;height:356px;border-radius:.9rem;flex:none}
+footer{border-top:2px solid #cfe9b8;padding:1.4rem 0 2.5rem}
+@media(max-width:30rem){.game{align-items:flex-start}.game img{width:76px;height:76px;border-radius:17px}}

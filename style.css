@@ -9,6 +9,6 @@ p,li{max-width:42rem}main{padding:.5rem 0 3rem}ul,ol{padding-left:1.25rem}li{mar
 .b{display:inline-block;margin-top:1rem;padding:.7rem 1.4rem;border-radius:1rem;background:#3a2140;color:#fff;font-weight:700;text-decoration:none}.b:hover{background:#573360}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.6rem 1.4rem;padding:0;list-style:none}.cards li{margin:0}
 .cards a{display:block;text-decoration:none}.cards img{width:100%;height:auto;border-radius:1rem;display:block}.cards strong{display:block;margin-top:.6rem;font-size:1.1rem;text-decoration:underline;text-underline-offset:.2em}
-.shots{display:flex;gap:.9rem;overflow-x:auto;padding:.2rem 0 1rem}.shots img{width:200px;height:356px;border-radius:.9rem;flex:none}
+.shots{display:flex;gap:.9rem;overflow-x:auto;padding:.2rem 0 1rem}.shots img{width:200px;height:356px;border-radius:.9rem;flex:none}.shots img.w{width:480px;height:270px}
 footer{border-top:2px solid #cfe9b8;padding:1.4rem 0 2.5rem}
-@media(max-width:30rem){.game{align-items:flex-start}.game img{width:76px;height:76px;border-radius:17px}}
+@media(max-width:30rem){.shots img.w{width:304px;height:171px}.game{align-items:flex-start}.game img{width:76px;height:76px;border-radius:17px}}
